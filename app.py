@@ -6,8 +6,8 @@ from pathlib import Path
 
 # Page configuration
 st.set_page_config(
-    page_title="Loan Eligibility Predictor",
-    page_icon="🪙",
+    page_title="Loan Eligibility Predictor For Grindcash",
+    page_icon="st.image("")",
     layout="centered"
 )
 
@@ -27,7 +27,7 @@ except Exception as error:
     st.stop()
 
 # Application heading
-st.title("🏦 Bank Loan Eligibility System")
+st.title(" Grind Cash Limited")
 
 st.write(
     "Enter the applicant's information below to predict "
@@ -35,9 +35,8 @@ st.write(
 )
 
 st.info(
-    "This system predicts historical loan approval patterns "
-    "from its training dataset. Note: It does not establish whether "
-    "a borrower will repay a loan or default."
+    "This app mainly is For the purpose of investing and saving 
+    in our Grind Cash loan app."
 )
 
 # Applicant information form
@@ -142,18 +141,18 @@ if submitted:
         st.success("Predicted Outcome: Loan Approved")
         st.write(
             "The model predicts an approval outcome "
-            "based on patterns in the historical dataset."
+            "based on savings and investment using old records."
         )
     else:
         st.error("Predicted Outcome: Loan Not Approved")
         st.write(
             "The model predicts a rejection outcome "
-            "based on patterns in the historical dataset."
+            "based on savings and investment using old records."
         )
 
     st.caption(
         "This is an experimental machine learning prediction, "
-        "not an actual lending decision."
+        "done as a portfolio project."
     )
 
 # Footer
