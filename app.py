@@ -7,7 +7,7 @@ from pathlib import Path
 # Page configuration
 st.set_page_config(
     page_title="Loan Eligibility Predictor For Grindcash",
-    page_icon="st.image("")",
+    page_icon="🎫",
     layout="centered"
 )
 
@@ -27,7 +27,7 @@ except Exception as error:
     st.stop()
 
 # Application heading
-st.title(" Grind Cash Limited")
+st.title("💎 Grind Cash Limited")
 
 st.write(
     "Enter the applicant's information below to predict "
