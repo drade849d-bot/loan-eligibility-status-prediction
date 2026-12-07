@@ -35,8 +35,8 @@ st.write(
 )
 
 st.info(
-    "This app mainly is For the purpose of investing and saving 
-    in our Grind Cash loan app."
+    "This app mainly is For the purpose of investing and saving" 
+    "in our Grind Cash loan app."
 )
 
 # Applicant information form
